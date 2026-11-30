@@ -1,7 +1,7 @@
 {
   "name": "marteloio",
   "displayName": "Marteloio",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Capture a family tree from a conversation: who is in it, one person's record, a search of the workspace, and, after approval, a person added or corrected.",
   "keywords": [
     "genealogy",
